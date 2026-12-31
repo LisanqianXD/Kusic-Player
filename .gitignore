@@ -1,0 +1,9 @@
+/build-*/
+**/Kusic.LocalEdition.Data/
+*.pdb
+*.exe
+*.dll
+*.zip
+*.bak
+*.pending
+*.log

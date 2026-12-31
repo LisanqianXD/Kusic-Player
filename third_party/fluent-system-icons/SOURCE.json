@@ -1,0 +1,86 @@
+{
+  "repository": "https://github.com/microsoft/fluentui-system-icons",
+  "commit": "9eb184e96268d3293462f9d9d19225b4c7b07774",
+  "icons": {
+    "home": [
+      "Home",
+      "regular"
+    ],
+    "home_filled": [
+      "Home",
+      "filled"
+    ],
+    "library": [
+      "Library",
+      "regular"
+    ],
+    "heart": [
+      "Heart",
+      "regular"
+    ],
+    "heart_filled": [
+      "Heart",
+      "filled"
+    ],
+    "queue": [
+      "Text Bullet List LTR",
+      "regular"
+    ],
+    "source": [
+      "Cloud",
+      "regular"
+    ],
+    "shuffle": [
+      "Arrow Shuffle",
+      "regular"
+    ],
+    "repeat": [
+      "Arrow Repeat All",
+      "regular"
+    ],
+    "repeat_one": [
+      "Arrow Repeat 1",
+      "regular"
+    ],
+    "sequence": [
+      "Arrow Right",
+      "regular"
+    ],
+    "play": [
+      "Play",
+      "filled"
+    ],
+    "pause": [
+      "Pause",
+      "filled"
+    ],
+    "previous": [
+      "Previous",
+      "filled"
+    ],
+    "next": [
+      "Next",
+      "filled"
+    ],
+    "plus": [
+      "Add",
+      "regular"
+    ],
+    "down": [
+      "Chevron Down",
+      "regular"
+    ],
+    "search": [
+      "Search",
+      "regular"
+    ],
+    "more": [
+      "More Horizontal",
+      "regular"
+    ],
+    "music": [
+      "Music Note 2",
+      "regular"
+    ]
+  }
+}
